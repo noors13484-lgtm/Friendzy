@@ -1,0 +1,2 @@
+# Friendzy
+Friendzy Chatting App �
